@@ -17,3 +17,16 @@ models:
         tests:
           - unique
           - not_null
+
+exposures:
+  - name: jaffle_shop_weekly_metrics
+    label: Jaffle Shop Weekly Metrics
+    description: Weekly order Metrics for Jaffle shop
+    depends_on:
+      - ref('fct_orders')      
+    owner:
+      name: Data Team
+      email: data_team@jaffle_shop.com
+    type: dashboard
+    maturity: high
+    url: test.com
